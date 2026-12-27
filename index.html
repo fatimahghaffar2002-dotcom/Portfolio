@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fatima Ghaffar | Agentic AI Developer Portfolio">
+  <title>Fatima Ghaffar | Agentic AI Developer</title>
+  <style>
+    :root {
+      --bg:#07111f; --panel:#0e1d30; --panel2:#12263e;
+      --text:#f4f7ff; --muted:#a8b7cb; --blue:#398bff;
+      --cyan:#43d9f5; --line:rgba(255,255,255,.10);
+    }
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(7,17,31,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:23px;font-weight:800;letter-spacing:-1px}.brand span{color:var(--cyan)}
+    .nav{display:flex;gap:22px;list-style:none;flex-wrap:wrap}.nav a{font-size:13px;color:var(--muted)}.nav a:hover{color:var(--cyan)}
+    .hero{padding:115px 0 105px;background:radial-gradient(ellipse at 85% 15%,rgba(57,139,255,.22),transparent 38%),radial-gradient(ellipse at 5% 90%,rgba(67,217,245,.10),transparent 32%)}
+    .eyebrow{display:inline-block;padding:7px 14px;border:1px solid rgba(67,217,245,.25);border-radius:30px;color:var(--cyan);background:rgba(57,139,255,.10);font-size:12px;letter-spacing:1px}
+    h1{font-size:clamp(42px,7vw,72px);line-height:1.12;letter-spacing:-2px;margin:24px 0}
+    .gradient{background:linear-gradient(90deg,var(--blue),var(--cyan));background-clip:text;-webkit-background-clip:text;color:transparent}
+    .hero p{max-width:680px;color:var(--muted);font-size:17px;margin-bottom:30px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 21px;border-radius:8px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:linear-gradient(90deg,#2878eb,#2460c7);border-color:transparent}.btn:hover{transform:translateY(-3px)}
+    section{padding:82px 0}.section-head{margin-bottom:32px}.section-head h2{font-size:clamp(28px,4vw,38px);letter-spacing:-1px}.section-head p{color:var(--muted);margin-top:7px}
+    .about-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:22px}
+    .panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:26px}
+    .panel p{color:var(--muted);margin-top:12px}
+    .facts h3,.card h3{margin-bottom:12px}.facts p{margin:8px 0;font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{transition:.2s}.card:hover{transform:translateY(-4px);border-color:rgba(67,217,245,.4)}
+    .icon{font-size:27px;margin-bottom:12px}.card p{font-size:14px;color:var(--muted)}
+    .project{grid-column:1/-1}
+    .project-intro{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+    .project-intro p{color:var(--muted);font-size:14px}
+    .project-label{color:var(--cyan);font-size:12px;letter-spacing:1px;font-weight:700}
+    .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:24px}
+    .gallery figure{background:var(--panel2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+    .gallery img{display:block;width:100%;height:230px;object-fit:cover}
+    .gallery figcaption{padding:10px 13px;color:var(--muted);font-size:12px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.chips span,.skill-list span{background:var(--panel2);color:#bdeeff;padding:6px 11px;border-radius:6px;font-size:12px}
+    .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .skill-list{display:flex;flex-wrap:wrap;gap:9px}
+    .education{border-left:3px solid var(--blue);margin-bottom:15px}.education p{color:var(--muted);font-size:14px}
+    .contact{padding:40px;text-align:center;background:linear-gradient(135deg,#102b4d,#0e1d30);border:1px solid var(--line);border-radius:18px}
+    .contact p{color:var(--muted);max-width:620px;margin:12px auto 24px}
+    .contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:var(--muted);font-size:13px}
+    @media(max-width:760px){nav{padding:14px 0;flex-direction:column}.nav{justify-content:center;gap:13px}.about-grid,.project-intro{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:520px){.grid,.skills,.gallery{grid-template-columns:1fr}.hero{padding:85px 0}.gallery img{height:auto;max-height:300px}section{padding:62px 0}.contact{padding:28px 18px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">Fatima<span>.</span></a>
+    <ul class="nav">
+      <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <span class="eyebrow">AI DEVELOPMENT · AUTOMATION</span>
+      <h1>Hi, I'm Fatima.<br><span class="gradient">Agentic AI Developer</span></h1>
+      <p>I build practical AI-powered applications, intelligent chatbots, RAG-based systems, and automation workflows to help solve real-world problems.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore My Projects</a>
+        <a class="btn" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><h2>About <span class="gradient">Me</span></h2><p>A little introduction</p></div>
+      <div class="about-grid">
+        <div class="panel">
+          <h3>Learning, building, and improving with AI</h3>
+          <p>I am an aspiring Agentic AI Developer interested in creating useful AI systems for businesses and everyday workflows.</p>
+          <p>My current focus includes Python development, AI agents, Retrieval-Augmented Generation (RAG), database integration, and automation.</p>
+          <p>I enjoy turning concepts into practical projects and continuously improving my technical skills through hands-on learning.</p>
+        </div>
+        <div class="panel facts">
+          <h3>Quick Information</h3>
+          <p><strong>Name:</strong> Fatima Ghaffar</p>
+          <p><strong>Role:</strong> Agentic AI Developer</p>
+          <p><strong>Location:</strong> Lahore, Pakistan</p>
+          <p><strong>Focus:</strong> AI &amp; Automation</p>
+          <p><strong>Education:</strong> ADP Artificial Intelligence (Ongoing)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><h2>What I <span class="gradient">Work On</span></h2><p>Areas of interest and development</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">🤖</div><h3>AI Chatbots</h3><p>Conversational assistants for answering questions and supporting customer interactions.</p></article>
+        <article class="card"><div class="icon">📚</div><h3>RAG Applications</h3><p>Knowledge-based AI applications that retrieve relevant information from documents.</p></article>
+        <article class="card"><div class="icon">⚙️</div><h3>Agentic AI</h3><p>AI agents that use tools and connected workflows to complete defined tasks.</p></article>
+        <article class="card"><div class="icon">🔄</div><h3>Workflow Automation</h3><p>Streamlining repetitive processes through software and AI integrations.</p></article>
+        <article class="card"><div class="icon">🗄️</div><h3>Database Integration</h3><p>Connecting applications to databases for storing and retrieving information.</p></article>
+        <article class="card"><div class="icon">💬</div><h3>Customer Support Systems</h3><p>Building support-focused AI workflows for common customer queries.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><h2>Featured <span class="gradient">Project</span></h2><p>Practical work and learning in progress</p></div>
+      <article class="card project">
+        <div class="project-intro">
+          <div>
+            <span class="project-label">AI AGENT · RAG · IN PROGRESS</span>
+            <h3 style="font-size:25px;margin:8px 0">Al-Khan Restaurant AI Agent</h3>
+          </div>
+          <p>A restaurant-focused AI assistant designed to answer menu-related questions using a knowledge base. An SQLite-powered customer ordering workflow is currently being developed.</p>
+        </div>
+        <div class="chips"><span>Python</span><span>LangChain</span><span>RAG</span><span>Gemini API</span><span>SQLite</span><span>Render</span></div>
+        <div class="gallery">
+          <figure><img src="assets/demo-website.webp" alt="Al-Khan restaurant application preview"><figcaption>Restaurant application preview</figcaption></figure>
+          <figure><img src="assets/langsmith-overview.webp" alt="LangSmith project overview"><figcaption>LangSmith project overview</figcaption></figure>
+          <figure><img src="assets/langsmith-tracing.webp" alt="LangSmith tracing view"><figcaption>LangSmith tracing</figcaption></figure>
+          <figure><img src="assets/monitoring-analytics.webp" alt="Monitoring and analytics view"><figcaption>Monitoring and analytics</figcaption></figure>
+          <figure><img src="assets/render-deployment.webp" alt="Render deployment view"><figcaption>Deployment view</figcaption></figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head"><h2>Technical <span class="gradient">Skills</span></h2><p>Tools and technologies I am learning and using</p></div>
+      <div class="skills">
+        <div class="panel"><h3>Programming &amp; AI</h3><div class="skill-list"><span>Python</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>FAISS</span><span>Gemini API</span></div></div>
+        <div class="panel"><h3>Tools &amp; Development</h3><div class="skill-list"><span>SQLite</span><span>GitHub</span><span>VS Code</span><span>LangSmith</span><span>Render</span><span>API Integration</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head"><h2>My <span class="gradient">Education</span></h2><p>Academic and professional learning</p></div>
+      <div class="panel education"><h3>Associate Degree Program – Artificial Intelligence</h3><p>Mao College · Affiliated with Punjab University · Ongoing</p></div>
+      <div class="panel education"><h3>Agentic AI Training</h3><p>Arfa Karim / Ideoversity · Ongoing</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2>Let's <span class="gradient">Connect</span></h2>
+        <p>Have a project idea, collaboration opportunity, or question about AI development? Feel free to reach out.</p>
+        <div class="contact-links">
+          <a class="btn primary" href="mailto:fatimahghaffar2002@gmail.com">Email Me</a>
+          <a class="btn" href="https://www.linkedin.com/in/fatima-ghaffar-120942282" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/fatimahghaffar2002-dotcom" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://wa.me/923294858142" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Fatima Ghaffar · Agentic AI Developer</div></footer>
+</body>
+</html>
